@@ -1,2 +1,4 @@
 *.o
 session-inspect
+tests/run_tests
+tests/*.session
