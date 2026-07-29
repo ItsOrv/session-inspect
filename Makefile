@@ -2,3 +2,5 @@ CC      ?= cc
 CFLAGS  ?= -std=c11 -O2 -Wall -Wextra -Wpedantic -Wshadow -Wconversion
 LDFLAGS ?=
 
+SRC     := src/sqlite.c src/session.c
+OBJ     := $(SRC:.c=.o)
