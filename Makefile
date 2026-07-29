@@ -6,3 +6,5 @@ SRC     := src/sqlite.c src/session.c
 OBJ     := $(SRC:.c=.o)
 BIN     := session-inspect
 
+.PHONY: all clean test asan
+
