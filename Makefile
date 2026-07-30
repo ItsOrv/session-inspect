@@ -10,3 +10,4 @@ BIN     := session-inspect
 
 all: $(BIN)
 
+$(BIN): $(OBJ) src/main.o
