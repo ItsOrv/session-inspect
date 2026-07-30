@@ -8,3 +8,5 @@ BIN     := session-inspect
 
 .PHONY: all clean test asan
 
+all: $(BIN)
+
