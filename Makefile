@@ -13,3 +13,5 @@ all: $(BIN)
 $(BIN): $(OBJ) src/main.o
 	$(CC) $(CFLAGS) -o $@ $^ $(LDFLAGS)
 
+%.o: %.c
+	$(CC) $(CFLAGS) -c -o $@ $<
