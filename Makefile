@@ -17,3 +17,5 @@ $(BIN): $(OBJ) src/main.o
 	$(CC) $(CFLAGS) -c -o $@ $<
 
 test: $(BIN) tests/run_tests
+	./tests/run_tests
+
