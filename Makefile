@@ -27,3 +27,4 @@ asan: clean tests/run_tests
 	./tests/run_tests
 
 clean:
+	rm -f $(OBJ) src/main.o $(BIN) tests/run_tests
