@@ -23,3 +23,5 @@ tests/run_tests: tests/run_tests.c $(SRC)
 	$(CC) $(CFLAGS) -Isrc -o $@ $^ $(LDFLAGS)
 
 asan: CFLAGS += -fsanitize=address,undefined -g -O1
+asan: clean tests/run_tests
+	./tests/run_tests
