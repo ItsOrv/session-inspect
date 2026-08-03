@@ -12,3 +12,5 @@
 #define MAX_DEPTH 32
 
 const char *sq_strerror(sq_status status) {
+    switch (status) {
+        case SQ_OK: return "ok";
