@@ -10,3 +10,5 @@
 #define SQLITE_MAGIC "SQLite format 3"
 #define HEADER_SIZE 100
 #define MAX_DEPTH 32
+
+const char *sq_strerror(sq_status status) {
