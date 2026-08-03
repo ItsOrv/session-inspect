@@ -6,3 +6,5 @@
 #include <sys/mman.h>
 #include <sys/stat.h>
 #include <unistd.h>
+
+#define SQLITE_MAGIC "SQLite format 3"
