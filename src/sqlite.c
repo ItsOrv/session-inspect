@@ -8,3 +8,5 @@
 #include <unistd.h>
 
 #define SQLITE_MAGIC "SQLite format 3"
+#define HEADER_SIZE 100
+#define MAX_DEPTH 32
