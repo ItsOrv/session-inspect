@@ -17,3 +17,5 @@ const char *sq_strerror(sq_status status) {
         case SQ_ERR_IO: return "cannot read file";
         case SQ_ERR_NOT_SQLITE: return "not a SQLite database";
         case SQ_ERR_TRUNCATED: return "file is shorter than its header claims";
+        case SQ_ERR_CORRUPT: return "malformed page or record";
+        case SQ_ERR_UNSUPPORTED: return "unsupported database feature";
