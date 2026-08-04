@@ -14,3 +14,4 @@
 const char *sq_strerror(sq_status status) {
     switch (status) {
         case SQ_OK: return "ok";
+        case SQ_ERR_IO: return "cannot read file";
