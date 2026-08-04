@@ -15,3 +15,5 @@ const char *sq_strerror(sq_status status) {
     switch (status) {
         case SQ_OK: return "ok";
         case SQ_ERR_IO: return "cannot read file";
+        case SQ_ERR_NOT_SQLITE: return "not a SQLite database";
+        case SQ_ERR_TRUNCATED: return "file is shorter than its header claims";
