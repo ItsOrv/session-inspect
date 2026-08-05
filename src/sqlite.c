@@ -23,3 +23,5 @@ const char *sq_strerror(sq_status status) {
         case SQ_ERR_TOO_DEEP: return "b-tree nested deeper than expected";
     }
     return "unknown error";
+}
+
