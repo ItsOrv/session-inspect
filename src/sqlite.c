@@ -25,3 +25,5 @@ const char *sq_strerror(sq_status status) {
     return "unknown error";
 }
 
+static uint16_t read_u16(const uint8_t *p) { return (uint16_t)((p[0] << 8) | p[1]); }
+
