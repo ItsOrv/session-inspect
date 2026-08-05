@@ -21,3 +21,5 @@ const char *sq_strerror(sq_status status) {
         case SQ_ERR_UNSUPPORTED: return "unsupported database feature";
         case SQ_ERR_NO_TABLE: return "table not found";
         case SQ_ERR_TOO_DEEP: return "b-tree nested deeper than expected";
+    }
+    return "unknown error";
