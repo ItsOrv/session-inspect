@@ -32,3 +32,5 @@ static uint32_t read_u32(const uint8_t *p) {
 }
 
 /* SQLite varint: up to nine bytes, seven bits each except the last.
+ * Returns bytes consumed, or 0 if the buffer ends first. */
+static int read_varint(const uint8_t *p, const uint8_t *end, uint64_t *out) {
