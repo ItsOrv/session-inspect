@@ -40,3 +40,5 @@ static int read_varint(const uint8_t *p, const uint8_t *end, uint64_t *out) {
         value = (value << 7) | (p[i] & 0x7f);
         if (!(p[i] & 0x80)) {
             *out = value;
+            return i + 1;
+        }
