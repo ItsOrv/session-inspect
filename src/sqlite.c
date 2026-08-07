@@ -36,3 +36,5 @@ static uint32_t read_u32(const uint8_t *p) {
 static int read_varint(const uint8_t *p, const uint8_t *end, uint64_t *out) {
     uint64_t value = 0;
     for (int i = 0; i < 8; i++) {
+        if (p + i >= end) return 0;
+        value = (value << 7) | (p[i] & 0x7f);
