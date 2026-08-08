@@ -42,3 +42,5 @@ static int read_varint(const uint8_t *p, const uint8_t *end, uint64_t *out) {
             *out = value;
             return i + 1;
         }
+    }
+    if (p + 8 >= end) return 0;
