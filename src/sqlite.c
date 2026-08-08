@@ -47,3 +47,5 @@ static int read_varint(const uint8_t *p, const uint8_t *end, uint64_t *out) {
     *out = (value << 8) | p[8];
     return 9;
 }
+
+sq_status sq_open(const char *path, sq_db *db) {
