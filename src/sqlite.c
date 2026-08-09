@@ -53,3 +53,5 @@ sq_status sq_open(const char *path, sq_db *db) {
 
     int fd = open(path, O_RDONLY);
     if (fd < 0) return SQ_ERR_IO;
+
+    struct stat info;
