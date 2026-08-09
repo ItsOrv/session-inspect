@@ -51,3 +51,5 @@ static int read_varint(const uint8_t *p, const uint8_t *end, uint64_t *out) {
 sq_status sq_open(const char *path, sq_db *db) {
     memset(db, 0, sizeof(*db));
 
+    int fd = open(path, O_RDONLY);
+    if (fd < 0) return SQ_ERR_IO;
