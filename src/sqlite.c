@@ -59,3 +59,5 @@ sq_status sq_open(const char *path, sq_db *db) {
         close(fd);
         return info.st_size < HEADER_SIZE ? SQ_ERR_TRUNCATED : SQ_ERR_IO;
     }
+
+    void *mapped = mmap(NULL, (size_t)info.st_size, PROT_READ, MAP_PRIVATE, fd, 0);
