@@ -57,3 +57,5 @@ sq_status sq_open(const char *path, sq_db *db) {
     struct stat info;
     if (fstat(fd, &info) != 0 || info.st_size < HEADER_SIZE) {
         close(fd);
+        return info.st_size < HEADER_SIZE ? SQ_ERR_TRUNCATED : SQ_ERR_IO;
+    }
