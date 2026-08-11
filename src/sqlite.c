@@ -64,3 +64,5 @@ sq_status sq_open(const char *path, sq_db *db) {
     close(fd);
     if (mapped == MAP_FAILED) return SQ_ERR_IO;
 
+    db->data = mapped;
+    db->size = (size_t)info.st_size;
