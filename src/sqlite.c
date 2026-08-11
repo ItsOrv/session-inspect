@@ -63,3 +63,4 @@ sq_status sq_open(const char *path, sq_db *db) {
     void *mapped = mmap(NULL, (size_t)info.st_size, PROT_READ, MAP_PRIVATE, fd, 0);
     close(fd);
     if (mapped == MAP_FAILED) return SQ_ERR_IO;
+
