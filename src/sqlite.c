@@ -66,3 +66,5 @@ sq_status sq_open(const char *path, sq_db *db) {
 
     db->data = mapped;
     db->size = (size_t)info.st_size;
+
+    if (memcmp(db->data, SQLITE_MAGIC, sizeof(SQLITE_MAGIC)) != 0) {
