@@ -72,3 +72,5 @@ sq_status sq_open(const char *path, sq_db *db) {
         return SQ_ERR_NOT_SQLITE;
     }
 
+    uint32_t page_size = read_u16(db->data + 16);
+    /* 1 is the documented encoding of a 65536-byte page. */
