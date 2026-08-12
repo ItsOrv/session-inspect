@@ -74,3 +74,5 @@ sq_status sq_open(const char *path, sq_db *db) {
 
     uint32_t page_size = read_u16(db->data + 16);
     /* 1 is the documented encoding of a 65536-byte page. */
+    if (page_size == 1) page_size = 65536;
+    if (page_size < 512 || (page_size & (page_size - 1)) != 0) {
