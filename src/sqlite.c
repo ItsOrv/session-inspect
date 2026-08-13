@@ -78,3 +78,4 @@ sq_status sq_open(const char *path, sq_db *db) {
     if (page_size < 512 || (page_size & (page_size - 1)) != 0) {
         sq_close(db);
         return SQ_ERR_CORRUPT;
+    }
