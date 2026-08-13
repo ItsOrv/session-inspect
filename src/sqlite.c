@@ -79,3 +79,5 @@ sq_status sq_open(const char *path, sq_db *db) {
         sq_close(db);
         return SQ_ERR_CORRUPT;
     }
+
+    db->page_size = page_size;
