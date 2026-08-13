@@ -81,3 +81,5 @@ sq_status sq_open(const char *path, sq_db *db) {
     }
 
     db->page_size = page_size;
+    db->page_count = (uint32_t)(db->size / page_size);
+    if (db->page_count == 0) {
