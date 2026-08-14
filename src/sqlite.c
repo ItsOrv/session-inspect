@@ -91,3 +91,5 @@ sq_status sq_open(const char *path, sq_db *db) {
 
 void sq_close(sq_db *db) {
     if (db->data) munmap(db->data, db->size);
+    memset(db, 0, sizeof(*db));
+}
