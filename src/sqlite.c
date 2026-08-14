@@ -87,3 +87,5 @@ sq_status sq_open(const char *path, sq_db *db) {
         return SQ_ERR_TRUNCATED;
     }
     return SQ_OK;
+}
+
