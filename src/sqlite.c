@@ -85,3 +85,5 @@ sq_status sq_open(const char *path, sq_db *db) {
     if (db->page_count == 0) {
         sq_close(db);
         return SQ_ERR_TRUNCATED;
+    }
+    return SQ_OK;
