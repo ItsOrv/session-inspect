@@ -95,3 +95,4 @@ void sq_close(sq_db *db) {
 }
 
 /* Pages are one-based. Page 1 carries the 100-byte file header. */
+static const uint8_t *page_at(const sq_db *db, uint32_t page, size_t *usable) {
