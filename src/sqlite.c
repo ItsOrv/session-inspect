@@ -98,3 +98,5 @@ void sq_close(sq_db *db) {
 static const uint8_t *page_at(const sq_db *db, uint32_t page, size_t *usable) {
     if (page == 0 || page > db->page_count) return NULL;
     const uint8_t *base = db->data + (size_t)(page - 1) * db->page_size;
+    *usable = db->page_size;
+    return base;
