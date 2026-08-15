@@ -93,3 +93,5 @@ void sq_close(sq_db *db) {
     if (db->data) munmap(db->data, db->size);
     memset(db, 0, sizeof(*db));
 }
+
+/* Pages are one-based. Page 1 carries the 100-byte file header. */
