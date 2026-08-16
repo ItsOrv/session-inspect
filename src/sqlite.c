@@ -100,3 +100,5 @@ static const uint8_t *page_at(const sq_db *db, uint32_t page, size_t *usable) {
     const uint8_t *base = db->data + (size_t)(page - 1) * db->page_size;
     *usable = db->page_size;
     return base;
+}
+
