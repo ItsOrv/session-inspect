@@ -104,3 +104,5 @@ static const uint8_t *page_at(const sq_db *db, uint32_t page, size_t *usable) {
 
 static sq_status parse_record(const uint8_t *payload, size_t length, int64_t rowid, sq_row *row) {
     const uint8_t *end = payload + length;
+    uint64_t header_size = 0;
+
