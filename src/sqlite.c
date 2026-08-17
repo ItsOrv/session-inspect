@@ -106,3 +106,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
     const uint8_t *end = payload + length;
     uint64_t header_size = 0;
 
+    int used = read_varint(payload, end, &header_size);
+    if (used == 0 || header_size > length) return SQ_ERR_CORRUPT;
