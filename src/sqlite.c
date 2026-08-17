@@ -110,3 +110,4 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
     if (used == 0 || header_size > length) return SQ_ERR_CORRUPT;
 
     const uint8_t *type_cursor = payload + used;
+    const uint8_t *header_end = payload + header_size;
