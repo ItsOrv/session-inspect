@@ -117,3 +117,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
     row->column_count = 0;
 
     while (type_cursor < header_end && row->column_count < SQ_MAX_COLUMNS) {
+        uint64_t serial = 0;
+        int consumed = read_varint(type_cursor, header_end, &serial);
