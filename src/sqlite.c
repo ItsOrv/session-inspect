@@ -115,3 +115,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
     if (header_end > end) return SQ_ERR_CORRUPT;
 
     row->column_count = 0;
+
+    while (type_cursor < header_end && row->column_count < SQ_MAX_COLUMNS) {
