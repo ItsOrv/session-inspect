@@ -125,3 +125,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
         sq_value *value = &row->columns[row->column_count++];
         memset(value, 0, sizeof(*value));
 
+        size_t width;
+        switch (serial) {
