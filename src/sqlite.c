@@ -121,3 +121,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
         int consumed = read_varint(type_cursor, header_end, &serial);
         if (consumed == 0) return SQ_ERR_CORRUPT;
         type_cursor += consumed;
+
+        sq_value *value = &row->columns[row->column_count++];
