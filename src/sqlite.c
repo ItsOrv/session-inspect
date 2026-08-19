@@ -127,3 +127,4 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
 
         size_t width;
         switch (serial) {
+            case 0: value->type = SQ_NULL; width = 0; break;
