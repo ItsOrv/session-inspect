@@ -132,3 +132,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
                 value->type = SQ_INT;
                 width = (serial <= 4) ? (size_t)serial : (serial == 5 ? 6 : 8);
                 break;
+            case 7: value->type = SQ_FLOAT; width = 8; break;
+            case 8: value->type = SQ_INT; value->integer = 0; width = 0; break;
