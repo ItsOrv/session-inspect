@@ -136,3 +136,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
             case 8: value->type = SQ_INT; value->integer = 0; width = 0; break;
             case 9: value->type = SQ_INT; value->integer = 1; width = 0; break;
             case 10: case 11: return SQ_ERR_CORRUPT; /* reserved */
+            default:
+                value->type = (serial % 2 == 0) ? SQ_BLOB : SQ_TEXT;
