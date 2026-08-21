@@ -140,3 +140,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
                 value->type = (serial % 2 == 0) ? SQ_BLOB : SQ_TEXT;
                 width = (size_t)((serial - (serial % 2 == 0 ? 12 : 13)) / 2);
                 break;
+        }
+
