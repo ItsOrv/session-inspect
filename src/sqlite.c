@@ -145,3 +145,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
         if (body + width > end) return SQ_ERR_CORRUPT;
 
         if (value->type == SQ_INT && width > 0) {
+            int64_t number = (body[0] & 0x80) ? -1 : 0; /* sign-extend */
+            for (size_t i = 0; i < width; i++) number = (number << 8) | body[i];
