@@ -149,3 +149,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
             for (size_t i = 0; i < width; i++) number = (number << 8) | body[i];
             value->integer = number;
         } else if (value->type == SQ_FLOAT) {
+            uint64_t bits = 0;
+            for (size_t i = 0; i < 8; i++) bits = (bits << 8) | body[i];
