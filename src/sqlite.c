@@ -151,3 +151,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
         } else if (value->type == SQ_FLOAT) {
             uint64_t bits = 0;
             for (size_t i = 0; i < 8; i++) bits = (bits << 8) | body[i];
+            memcpy(&value->real, &bits, sizeof(double));
+        } else if (value->type == SQ_TEXT || value->type == SQ_BLOB) {
