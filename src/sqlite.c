@@ -155,3 +155,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
         } else if (value->type == SQ_TEXT || value->type == SQ_BLOB) {
             value->bytes = body;
             value->length = width;
+        }
+        body += width;
