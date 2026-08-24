@@ -162,3 +162,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
     /* An INTEGER PRIMARY KEY column is stored as NULL and aliases the rowid. */
     if (row->column_count > 0 && row->columns[0].type == SQ_NULL) {
         row->columns[0].type = SQ_INT;
+        row->columns[0].integer = rowid;
+    }
