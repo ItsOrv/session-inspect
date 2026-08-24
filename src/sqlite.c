@@ -159,3 +159,4 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
         body += width;
     }
 
+    /* An INTEGER PRIMARY KEY column is stored as NULL and aliases the rowid. */
