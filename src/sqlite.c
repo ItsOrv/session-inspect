@@ -157,3 +157,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
             value->length = width;
         }
         body += width;
+    }
+
