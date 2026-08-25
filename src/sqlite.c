@@ -168,3 +168,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
 }
 
 static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
+                           sq_row_fn callback, void *user_data, int *stop) {
+    if (depth > MAX_DEPTH) return SQ_ERR_TOO_DEEP;
