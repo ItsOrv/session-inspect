@@ -166,3 +166,5 @@ static sq_status parse_record(const uint8_t *payload, size_t length, int64_t row
     }
     return SQ_OK;
 }
+
+static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
