@@ -172,3 +172,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
     if (depth > MAX_DEPTH) return SQ_ERR_TOO_DEEP;
     if (*stop) return SQ_OK;
 
+    size_t usable;
+    const uint8_t *base = page_at(db, page, &usable);
