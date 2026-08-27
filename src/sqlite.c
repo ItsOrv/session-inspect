@@ -181,3 +181,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
     const uint8_t *header = base + offset;
     if (offset + 8 > usable) return SQ_ERR_CORRUPT;
 
+    uint8_t page_type = header[0];
+    uint16_t cell_count = read_u16(header + 3);
