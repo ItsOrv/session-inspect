@@ -179,3 +179,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
     /* Page 1 keeps its b-tree header after the 100-byte file header. */
     size_t offset = (page == 1) ? HEADER_SIZE : 0;
     const uint8_t *header = base + offset;
+    if (offset + 8 > usable) return SQ_ERR_CORRUPT;
+
