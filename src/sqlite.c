@@ -183,3 +183,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
 
     uint8_t page_type = header[0];
     uint16_t cell_count = read_u16(header + 3);
+
+    size_t header_len = (page_type == 0x02 || page_type == 0x05) ? 12 : 8;
