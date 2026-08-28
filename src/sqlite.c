@@ -189,3 +189,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
 
     const uint8_t *pointers = header + header_len;
 
+    if (page_type == 0x05) { /* interior table page */
+        for (uint16_t i = 0; i < cell_count && !*stop; i++) {
