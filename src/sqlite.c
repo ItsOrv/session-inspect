@@ -192,3 +192,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
     if (page_type == 0x05) { /* interior table page */
         for (uint16_t i = 0; i < cell_count && !*stop; i++) {
             size_t cell_offset = read_u16(pointers + i * 2);
+            if (cell_offset + 4 > usable) return SQ_ERR_CORRUPT;
+            uint32_t child = read_u32(base + cell_offset);
