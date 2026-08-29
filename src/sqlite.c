@@ -196,3 +196,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
             uint32_t child = read_u32(base + cell_offset);
             sq_status status = walk_page(db, child, depth + 1, callback, user_data, stop);
             if (status != SQ_OK) return status;
+        }
+        uint32_t rightmost = read_u32(header + 8);
