@@ -194,3 +194,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
             size_t cell_offset = read_u16(pointers + i * 2);
             if (cell_offset + 4 > usable) return SQ_ERR_CORRUPT;
             uint32_t child = read_u32(base + cell_offset);
+            sq_status status = walk_page(db, child, depth + 1, callback, user_data, stop);
+            if (status != SQ_OK) return status;
