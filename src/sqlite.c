@@ -204,3 +204,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
         return SQ_OK;
     }
 
+    if (page_type != 0x0d) return SQ_ERR_UNSUPPORTED; /* leaf table page */
+
