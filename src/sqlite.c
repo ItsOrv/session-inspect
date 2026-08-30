@@ -202,3 +202,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
             return walk_page(db, rightmost, depth + 1, callback, user_data, stop);
         }
         return SQ_OK;
+    }
+
