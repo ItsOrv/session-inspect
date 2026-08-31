@@ -213,3 +213,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
         const uint8_t *cell = base + cell_offset;
         const uint8_t *cell_end = base + usable;
 
+        uint64_t payload_size = 0, rowid = 0;
+        int used = read_varint(cell, cell_end, &payload_size);
