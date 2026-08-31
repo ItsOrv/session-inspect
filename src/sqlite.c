@@ -211,3 +211,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
         if (cell_offset >= usable) return SQ_ERR_CORRUPT;
 
         const uint8_t *cell = base + cell_offset;
+        const uint8_t *cell_end = base + usable;
+
