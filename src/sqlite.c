@@ -221,3 +221,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
         used = read_varint(cell, cell_end, &rowid);
         if (used == 0) return SQ_ERR_CORRUPT;
         cell += used;
+
+        /* Payloads longer than the page spill onto overflow pages. Sessions and
