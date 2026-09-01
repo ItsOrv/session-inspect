@@ -217,3 +217,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
         int used = read_varint(cell, cell_end, &payload_size);
         if (used == 0) return SQ_ERR_CORRUPT;
         cell += used;
+
+        used = read_varint(cell, cell_end, &rowid);
