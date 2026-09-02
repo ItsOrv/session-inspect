@@ -226,3 +226,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
          * entities rows are small, so refuse rather than reassemble wrongly. */
         if (cell + payload_size > cell_end) return SQ_ERR_UNSUPPORTED;
 
+        sq_row row;
+        sq_status status = parse_record(cell, (size_t)payload_size, (int64_t)rowid, &row);
