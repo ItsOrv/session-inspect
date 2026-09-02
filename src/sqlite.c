@@ -224,3 +224,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
 
         /* Payloads longer than the page spill onto overflow pages. Sessions and
          * entities rows are small, so refuse rather than reassemble wrongly. */
+        if (cell + payload_size > cell_end) return SQ_ERR_UNSUPPORTED;
+
