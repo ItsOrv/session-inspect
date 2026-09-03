@@ -230,3 +230,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
         sq_status status = parse_record(cell, (size_t)payload_size, (int64_t)rowid, &row);
         if (status != SQ_OK) return status;
 
+        if (callback(&row, user_data)) *stop = 1;
+    }
