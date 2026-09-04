@@ -240,3 +240,4 @@ sq_status sq_walk_table(const sq_db *db, uint32_t root_page, sq_row_fn callback,
     return walk_page(db, root_page, 0, callback, user_data, &stop);
 }
 
+typedef struct {
