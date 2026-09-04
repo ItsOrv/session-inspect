@@ -236,3 +236,5 @@ static sq_status walk_page(const sq_db *db, uint32_t page, int depth,
 }
 
 sq_status sq_walk_table(const sq_db *db, uint32_t root_page, sq_row_fn callback, void *user_data) {
+    int stop = 0;
+    return walk_page(db, root_page, 0, callback, user_data, &stop);
