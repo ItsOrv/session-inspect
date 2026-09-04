@@ -241,3 +241,5 @@ sq_status sq_walk_table(const sq_db *db, uint32_t root_page, sq_row_fn callback,
 }
 
 typedef struct {
+    const char *wanted;
+    uint32_t root_page;
