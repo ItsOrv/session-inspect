@@ -245,3 +245,5 @@ typedef struct {
     uint32_t root_page;
     int found;
 } schema_search;
+
+static int schema_callback(const sq_row *row, void *user_data) {
