@@ -247,3 +247,5 @@ typedef struct {
 } schema_search;
 
 static int schema_callback(const sq_row *row, void *user_data) {
+    schema_search *search = user_data;
+    /* sqlite_schema: type, name, tbl_name, rootpage, sql */
