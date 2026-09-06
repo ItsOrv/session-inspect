@@ -253,3 +253,5 @@ static int schema_callback(const sq_row *row, void *user_data) {
     if (row->columns[0].type != SQ_TEXT || row->columns[1].type != SQ_TEXT) return 0;
 
     const sq_value *type = &row->columns[0];
+    const sq_value *name = &row->columns[1];
+
