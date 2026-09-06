@@ -251,3 +251,5 @@ static int schema_callback(const sq_row *row, void *user_data) {
     /* sqlite_schema: type, name, tbl_name, rootpage, sql */
     if (row->column_count < 4) return 0;
     if (row->columns[0].type != SQ_TEXT || row->columns[1].type != SQ_TEXT) return 0;
+
+    const sq_value *type = &row->columns[0];
