@@ -255,3 +255,5 @@ static int schema_callback(const sq_row *row, void *user_data) {
     const sq_value *type = &row->columns[0];
     const sq_value *name = &row->columns[1];
 
+    if (type->length != 5 || memcmp(type->bytes, "table", 5) != 0) return 0;
+
