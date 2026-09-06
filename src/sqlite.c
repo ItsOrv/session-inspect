@@ -257,3 +257,4 @@ static int schema_callback(const sq_row *row, void *user_data) {
 
     if (type->length != 5 || memcmp(type->bytes, "table", 5) != 0) return 0;
 
+    size_t wanted_len = strlen(search->wanted);
