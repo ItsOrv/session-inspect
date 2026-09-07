@@ -262,3 +262,5 @@ static int schema_callback(const sq_row *row, void *user_data) {
     if (row->columns[3].type != SQ_INT) return 0;
 
     search->root_page = (uint32_t)row->columns[3].integer;
+    search->found = 1;
+    return 1;
