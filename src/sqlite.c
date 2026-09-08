@@ -266,3 +266,5 @@ static int schema_callback(const sq_row *row, void *user_data) {
     return 1;
 }
 
+sq_status sq_find_table(const sq_db *db, const char *name, uint32_t *root_page) {
+    schema_search search = {.wanted = name, .root_page = 0, .found = 0};
