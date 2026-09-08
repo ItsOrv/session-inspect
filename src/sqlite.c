@@ -268,3 +268,5 @@ static int schema_callback(const sq_row *row, void *user_data) {
 
 sq_status sq_find_table(const sq_db *db, const char *name, uint32_t *root_page) {
     schema_search search = {.wanted = name, .root_page = 0, .found = 0};
+    sq_status status = sq_walk_table(db, 1, schema_callback, &search);
+    if (status != SQ_OK) return status;
