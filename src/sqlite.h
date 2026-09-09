@@ -1,3 +1,5 @@
 /* Minimal read-only SQLite reader: enough of the file format to walk a table
  * b-tree and pull rows out, without linking libsqlite3.
  *
+ * Reading the file directly means this still works on a session database that
+ * a running client holds a lock on, or one that was truncated mid-write. */
