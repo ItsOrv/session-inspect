@@ -272,3 +272,4 @@ sq_status sq_find_table(const sq_db *db, const char *name, uint32_t *root_page) 
     if (status != SQ_OK) return status;
     if (!search.found) return SQ_ERR_NO_TABLE;
     *root_page = search.root_page;
+    return SQ_OK;
