@@ -5,3 +5,5 @@
  * a running client holds a lock on, or one that was truncated mid-write. */
 #ifndef SQLITE_H
 #define SQLITE_H
+
+#include <stddef.h>
