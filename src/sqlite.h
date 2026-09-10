@@ -7,3 +7,5 @@
 #define SQLITE_H
 
 #include <stddef.h>
+#include <stdint.h>
+
