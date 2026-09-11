@@ -11,3 +11,5 @@
 
 typedef enum {
     SQ_OK = 0,
+    SQ_ERR_IO,
+    SQ_ERR_NOT_SQLITE,
