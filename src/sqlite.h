@@ -16,3 +16,5 @@ typedef enum {
     SQ_ERR_TRUNCATED,
     SQ_ERR_CORRUPT,
     SQ_ERR_UNSUPPORTED,
+    SQ_ERR_NO_TABLE,
+    SQ_ERR_TOO_DEEP
