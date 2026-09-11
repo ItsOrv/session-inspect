@@ -14,3 +14,5 @@ typedef enum {
     SQ_ERR_IO,
     SQ_ERR_NOT_SQLITE,
     SQ_ERR_TRUNCATED,
+    SQ_ERR_CORRUPT,
+    SQ_ERR_UNSUPPORTED,
