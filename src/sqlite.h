@@ -20,3 +20,5 @@ typedef enum {
     SQ_ERR_TOO_DEEP
 } sq_status;
 
+const char *sq_strerror(sq_status status);
+
