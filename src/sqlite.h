@@ -24,3 +24,5 @@ const char *sq_strerror(sq_status status);
 
 typedef struct {
     uint8_t *data;
+    size_t size;
+    uint32_t page_size;
