@@ -22,3 +22,5 @@ typedef enum {
 
 const char *sq_strerror(sq_status status);
 
+typedef struct {
+    uint8_t *data;
