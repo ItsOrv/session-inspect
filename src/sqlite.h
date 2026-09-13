@@ -26,3 +26,5 @@ typedef struct {
     uint8_t *data;
     size_t size;
     uint32_t page_size;
+    uint32_t page_count;
+} sq_db;
