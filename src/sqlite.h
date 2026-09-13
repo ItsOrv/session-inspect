@@ -29,3 +29,5 @@ typedef struct {
     uint32_t page_count;
 } sq_db;
 
+/* Column value as stored. Text and blob point into the mapped file and stay
+ * valid until sq_close. */
