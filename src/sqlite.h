@@ -28,3 +28,4 @@ typedef struct {
     uint32_t page_size;
     uint32_t page_count;
 } sq_db;
+
