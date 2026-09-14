@@ -37,3 +37,5 @@ typedef struct {
     sq_type type;
     int64_t integer;
     double real;
+    const uint8_t *bytes;
+    size_t length;
