@@ -31,3 +31,5 @@ typedef struct {
 
 /* Column value as stored. Text and blob point into the mapped file and stay
  * valid until sq_close. */
+typedef enum { SQ_NULL, SQ_INT, SQ_FLOAT, SQ_TEXT, SQ_BLOB } sq_type;
+
