@@ -35,3 +35,5 @@ typedef enum { SQ_NULL, SQ_INT, SQ_FLOAT, SQ_TEXT, SQ_BLOB } sq_type;
 
 typedef struct {
     sq_type type;
+    int64_t integer;
+    double real;
