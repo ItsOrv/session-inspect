@@ -41,3 +41,5 @@ typedef struct {
     size_t length;
 } sq_value;
 
+#define SQ_MAX_COLUMNS 32
+
