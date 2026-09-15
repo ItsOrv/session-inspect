@@ -43,3 +43,5 @@ typedef struct {
 
 #define SQ_MAX_COLUMNS 32
 
+typedef struct {
+    sq_value columns[SQ_MAX_COLUMNS];
