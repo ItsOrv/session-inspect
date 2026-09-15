@@ -45,3 +45,4 @@ typedef struct {
 
 typedef struct {
     sq_value columns[SQ_MAX_COLUMNS];
+    int column_count;
