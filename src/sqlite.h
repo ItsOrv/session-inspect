@@ -39,3 +39,5 @@ typedef struct {
     double real;
     const uint8_t *bytes;
     size_t length;
+} sq_value;
+
