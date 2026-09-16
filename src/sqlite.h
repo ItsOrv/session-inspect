@@ -48,3 +48,5 @@ typedef struct {
     int column_count;
 } sq_row;
 
+/* Called for each row. Return non-zero to stop the walk early. */
+typedef int (*sq_row_fn)(const sq_row *row, void *user_data);
