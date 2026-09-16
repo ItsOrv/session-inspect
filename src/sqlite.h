@@ -50,3 +50,5 @@ typedef struct {
 
 /* Called for each row. Return non-zero to stop the walk early. */
 typedef int (*sq_row_fn)(const sq_row *row, void *user_data);
+
+sq_status sq_open(const char *path, sq_db *db);
