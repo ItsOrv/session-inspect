@@ -52,3 +52,5 @@ typedef struct {
 typedef int (*sq_row_fn)(const sq_row *row, void *user_data);
 
 sq_status sq_open(const char *path, sq_db *db);
+void sq_close(sq_db *db);
+
