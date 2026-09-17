@@ -56,3 +56,5 @@ void sq_close(sq_db *db);
 
 /* Root page of a table by name, from the schema on page 1. */
 sq_status sq_find_table(const sq_db *db, const char *name, uint32_t *root_page);
+
+/* Walk every row of the table rooted at root_page. */
