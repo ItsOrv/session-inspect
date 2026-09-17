@@ -60,3 +60,4 @@ sq_status sq_find_table(const sq_db *db, const char *name, uint32_t *root_page);
 /* Walk every row of the table rooted at root_page. */
 sq_status sq_walk_table(const sq_db *db, uint32_t root_page, sq_row_fn callback, void *user_data);
 
+#endif
