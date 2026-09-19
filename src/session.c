@@ -10,3 +10,5 @@
  * session files carrying the same auth key show the same short string, which
  * is how you find duplicates across a directory without printing the key. */
 static uint64_t fingerprint(const uint8_t *data, size_t length) {
+    uint64_t hash = 1469598103934665603ULL;
+    for (size_t i = 0; i < length; i++) {
