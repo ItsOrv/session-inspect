@@ -17,3 +17,5 @@ static uint64_t fingerprint(const uint8_t *data, size_t length) {
     }
     return hash;
 }
+
+static int session_callback(const sq_row *row, void *user_data) {
