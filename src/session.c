@@ -15,3 +15,5 @@ static uint64_t fingerprint(const uint8_t *data, size_t length) {
         hash ^= data[i];
         hash *= 1099511628211ULL;
     }
+    return hash;
+}
