@@ -19,3 +19,5 @@ static uint64_t fingerprint(const uint8_t *data, size_t length) {
 }
 
 static int session_callback(const sq_row *row, void *user_data) {
+    session_info *info = user_data;
+    /* sessions: dc_id, server_address, port, auth_key, [takeout_id] */
