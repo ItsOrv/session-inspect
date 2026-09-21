@@ -25,3 +25,5 @@ static int session_callback(const sq_row *row, void *user_data) {
 
     if (row->columns[0].type == SQ_INT) info->dc_id = (int)row->columns[0].integer;
 
+    if (row->columns[1].type == SQ_TEXT) {
+        size_t length = row->columns[1].length;
