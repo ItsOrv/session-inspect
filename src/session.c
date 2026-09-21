@@ -23,3 +23,5 @@ static int session_callback(const sq_row *row, void *user_data) {
     /* sessions: dc_id, server_address, port, auth_key, [takeout_id] */
     if (row->column_count < 4) return 0;
 
+    if (row->columns[0].type == SQ_INT) info->dc_id = (int)row->columns[0].integer;
+
