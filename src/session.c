@@ -32,3 +32,5 @@ static int session_callback(const sq_row *row, void *user_data) {
         info->server[length] = '\0';
     }
 
+    if (row->columns[2].type == SQ_INT) info->port = (int)row->columns[2].integer;
+
