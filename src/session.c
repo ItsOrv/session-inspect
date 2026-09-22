@@ -28,3 +28,5 @@ static int session_callback(const sq_row *row, void *user_data) {
     if (row->columns[1].type == SQ_TEXT) {
         size_t length = row->columns[1].length;
         if (length >= sizeof(info->server)) length = sizeof(info->server) - 1;
+        memcpy(info->server, row->columns[1].bytes, length);
+        info->server[length] = '\0';
