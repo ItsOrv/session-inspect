@@ -38,3 +38,5 @@ static int session_callback(const sq_row *row, void *user_data) {
         info->auth_key_length = row->columns[3].length;
         info->auth_key_fingerprint = fingerprint(row->columns[3].bytes, row->columns[3].length);
         info->has_auth_key = row->columns[3].length == AUTH_KEY_BYTES;
+    }
+
