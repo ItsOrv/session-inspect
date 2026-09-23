@@ -34,3 +34,5 @@ static int session_callback(const sq_row *row, void *user_data) {
 
     if (row->columns[2].type == SQ_INT) info->port = (int)row->columns[2].integer;
 
+    if (row->columns[3].type == SQ_BLOB) {
+        info->auth_key_length = row->columns[3].length;
