@@ -40,3 +40,5 @@ static int session_callback(const sq_row *row, void *user_data) {
         info->has_auth_key = row->columns[3].length == AUTH_KEY_BYTES;
     }
 
+    info->has_session = 1;
+    return 1; /* Telethon keeps one row here. */
