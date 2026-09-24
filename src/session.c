@@ -42,3 +42,4 @@ static int session_callback(const sq_row *row, void *user_data) {
 
     info->has_session = 1;
     return 1; /* Telethon keeps one row here. */
+}
