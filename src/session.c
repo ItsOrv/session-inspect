@@ -47,3 +47,5 @@ static int session_callback(const sq_row *row, void *user_data) {
 static int count_callback(const sq_row *row, void *user_data) {
     (void)row;
     (*(long *)user_data)++;
+    return 0;
+}
