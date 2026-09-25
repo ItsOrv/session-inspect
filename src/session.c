@@ -53,3 +53,5 @@ static int count_callback(const sq_row *row, void *user_data) {
 sq_status session_read(const char *path, session_info *info) {
     memset(info, 0, sizeof(*info));
     info->dc_id = -1;
+    info->port = -1;
+
