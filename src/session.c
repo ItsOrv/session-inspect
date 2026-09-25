@@ -49,3 +49,5 @@ static int count_callback(const sq_row *row, void *user_data) {
     (*(long *)user_data)++;
     return 0;
 }
+
+sq_status session_read(const char *path, session_info *info) {
