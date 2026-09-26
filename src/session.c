@@ -55,3 +55,5 @@ sq_status session_read(const char *path, session_info *info) {
     info->dc_id = -1;
     info->port = -1;
 
+    sq_db db;
+    sq_status status = sq_open(path, &db);
