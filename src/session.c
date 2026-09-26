@@ -58,3 +58,5 @@ sq_status session_read(const char *path, session_info *info) {
     sq_db db;
     sq_status status = sq_open(path, &db);
     if (status != SQ_OK) return status;
+
+    uint32_t root;
