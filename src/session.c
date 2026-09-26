@@ -60,3 +60,5 @@ sq_status session_read(const char *path, session_info *info) {
     if (status != SQ_OK) return status;
 
     uint32_t root;
+    status = sq_find_table(&db, "sessions", &root);
+    if (status != SQ_OK) {
