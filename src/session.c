@@ -66,3 +66,5 @@ sq_status session_read(const char *path, session_info *info) {
         return status;
     }
 
+    status = sq_walk_table(&db, root, session_callback, info);
+    if (status != SQ_OK) {
