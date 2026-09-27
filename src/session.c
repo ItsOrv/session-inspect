@@ -64,3 +64,5 @@ sq_status session_read(const char *path, session_info *info) {
     if (status != SQ_OK) {
         sq_close(&db);
         return status;
+    }
+
