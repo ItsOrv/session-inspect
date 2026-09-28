@@ -72,3 +72,4 @@ sq_status session_read(const char *path, session_info *info) {
         return status;
     }
 
+    /* Entities are a cache of every chat the account has seen. A high count on
