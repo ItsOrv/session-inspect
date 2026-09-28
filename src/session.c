@@ -75,3 +75,5 @@ sq_status session_read(const char *path, session_info *info) {
     /* Entities are a cache of every chat the account has seen. A high count on
      * a leaked file is what turns "a dead key" into "a map of the account". */
     if (sq_find_table(&db, "entities", &root) == SQ_OK) {
+        info->entity_count = 0;
+        if (sq_walk_table(&db, root, count_callback, &info->entity_count) != SQ_OK) {
