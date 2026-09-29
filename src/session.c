@@ -81,3 +81,5 @@ sq_status session_read(const char *path, session_info *info) {
         }
     } else {
         info->entity_count = -1;
+    }
+
