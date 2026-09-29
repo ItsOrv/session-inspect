@@ -77,3 +77,5 @@ sq_status session_read(const char *path, session_info *info) {
     if (sq_find_table(&db, "entities", &root) == SQ_OK) {
         info->entity_count = 0;
         if (sq_walk_table(&db, root, count_callback, &info->entity_count) != SQ_OK) {
+            info->entity_count = -1;
+        }
