@@ -87,3 +87,4 @@ sq_status session_read(const char *path, session_info *info) {
     return SQ_OK;
 }
 
+void session_print(const char *path, const session_info *info, int json) {
