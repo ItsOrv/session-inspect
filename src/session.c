@@ -96,3 +96,5 @@ void session_print(const char *path, const session_info *info, int json) {
                info->auth_key_length, info->auth_key_fingerprint,
                info->has_auth_key ? "true" : "false", info->entity_count);
         return;
+    }
+
