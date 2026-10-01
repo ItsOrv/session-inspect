@@ -92,3 +92,5 @@ void session_print(const char *path, const session_info *info, int json) {
         printf("{\"file\":\"%s\",\"dc_id\":%d,\"server\":\"%s\",\"port\":%d,"
                "\"auth_key_bytes\":%zu,\"auth_key_fingerprint\":\"%016" PRIx64 "\","
                "\"usable\":%s,\"entities\":%ld}\n",
+               path, info->dc_id, info->server, info->port,
+               info->auth_key_length, info->auth_key_fingerprint,
