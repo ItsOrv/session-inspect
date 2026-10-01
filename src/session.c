@@ -90,3 +90,5 @@ sq_status session_read(const char *path, session_info *info) {
 void session_print(const char *path, const session_info *info, int json) {
     if (json) {
         printf("{\"file\":\"%s\",\"dc_id\":%d,\"server\":\"%s\",\"port\":%d,"
+               "\"auth_key_bytes\":%zu,\"auth_key_fingerprint\":\"%016" PRIx64 "\","
+               "\"usable\":%s,\"entities\":%ld}\n",
