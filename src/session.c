@@ -94,3 +94,5 @@ void session_print(const char *path, const session_info *info, int json) {
                "\"usable\":%s,\"entities\":%ld}\n",
                path, info->dc_id, info->server, info->port,
                info->auth_key_length, info->auth_key_fingerprint,
+               info->has_auth_key ? "true" : "false", info->entity_count);
+        return;
