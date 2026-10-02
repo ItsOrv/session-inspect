@@ -102,3 +102,4 @@ void session_print(const char *path, const session_info *info, int json) {
     printf("  dc            %d (%s:%d)\n", info->dc_id, info->server, info->port);
     printf("  auth key      %zu bytes, fingerprint %016" PRIx64 "%s\n",
            info->auth_key_length, info->auth_key_fingerprint,
+           info->has_auth_key ? "" : "  [not a full 256-byte key]");
