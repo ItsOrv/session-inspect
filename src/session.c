@@ -98,3 +98,5 @@ void session_print(const char *path, const session_info *info, int json) {
         return;
     }
 
+    printf("%s\n", path);
+    printf("  dc            %d (%s:%d)\n", info->dc_id, info->server, info->port);
