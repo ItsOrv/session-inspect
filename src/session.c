@@ -107,3 +107,5 @@ void session_print(const char *path, const session_info *info, int json) {
         printf("  entities      %ld cached\n", info->entity_count);
     } else {
         printf("  entities      unreadable\n");
+    }
+}
