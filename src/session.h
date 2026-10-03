@@ -1,2 +1,4 @@
 /* Telethon .session specifics on top of the generic reader. */
 #ifndef SESSION_H
+#define SESSION_H
+
