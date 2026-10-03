@@ -105,3 +105,5 @@ void session_print(const char *path, const session_info *info, int json) {
            info->has_auth_key ? "" : "  [not a full 256-byte key]");
     if (info->entity_count >= 0) {
         printf("  entities      %ld cached\n", info->entity_count);
+    } else {
+        printf("  entities      unreadable\n");
