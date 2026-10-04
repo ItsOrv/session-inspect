@@ -2,3 +2,5 @@
 #ifndef SESSION_H
 #define SESSION_H
 
+#include <stddef.h>
+#include <stdint.h>
