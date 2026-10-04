@@ -6,3 +6,4 @@
 #include <stdint.h>
 
 #include "sqlite.h"
+
