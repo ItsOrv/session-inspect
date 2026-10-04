@@ -7,3 +7,5 @@
 
 #include "sqlite.h"
 
+typedef struct {
+    int has_session;
