@@ -13,3 +13,5 @@ typedef struct {
     char server[64];
     int port;
     size_t auth_key_length;
+    uint64_t auth_key_fingerprint;
+    int has_auth_key;
