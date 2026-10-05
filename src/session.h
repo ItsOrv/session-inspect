@@ -11,3 +11,5 @@ typedef struct {
     int has_session;
     int dc_id;
     char server[64];
+    int port;
+    size_t auth_key_length;
