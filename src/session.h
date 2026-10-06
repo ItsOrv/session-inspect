@@ -15,3 +15,5 @@ typedef struct {
     size_t auth_key_length;
     uint64_t auth_key_fingerprint;
     int has_auth_key;
+    long entity_count; /* -1 when the table is missing or unreadable */
+} session_info;
