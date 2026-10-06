@@ -17,3 +17,5 @@ typedef struct {
     int has_auth_key;
     long entity_count; /* -1 when the table is missing or unreadable */
 } session_info;
+
+sq_status session_read(const char *path, session_info *info);
