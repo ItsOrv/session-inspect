@@ -21,3 +21,4 @@ typedef struct {
 sq_status session_read(const char *path, session_info *info);
 void session_print(const char *path, const session_info *info, int json);
 
+#endif
