@@ -4,3 +4,5 @@
 #include <string.h>
 
 #include "session.h"
+
+static void usage(void) {
