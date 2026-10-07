@@ -2,3 +2,5 @@
  * connecting to anything and without printing the key itself. */
 #include <stdio.h>
 #include <string.h>
+
+#include "session.h"
