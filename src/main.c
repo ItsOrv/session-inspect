@@ -6,3 +6,5 @@
 #include "session.h"
 
 static void usage(void) {
+    fprintf(stderr,
+            "usage: session-inspect [--json] FILE...\n"
