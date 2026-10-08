@@ -10,3 +10,5 @@ static void usage(void) {
             "usage: session-inspect [--json] FILE...\n"
             "\n"
             "  --json   one JSON object per file\n"
+            "  --help   this message\n");
+}
