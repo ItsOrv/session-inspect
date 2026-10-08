@@ -8,3 +8,5 @@
 static void usage(void) {
     fprintf(stderr,
             "usage: session-inspect [--json] FILE...\n"
+            "\n"
+            "  --json   one JSON object per file\n"
