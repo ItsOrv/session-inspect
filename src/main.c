@@ -12,3 +12,5 @@ static void usage(void) {
             "  --json   one JSON object per file\n"
             "  --help   this message\n");
 }
+
+int main(int argc, char **argv) {
