@@ -16,3 +16,4 @@ static void usage(void) {
 int main(int argc, char **argv) {
     int json = 0;
     int first = 1;
+
