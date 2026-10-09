@@ -19,3 +19,5 @@ int main(int argc, char **argv) {
 
     for (; first < argc; first++) {
         if (strcmp(argv[first], "--json") == 0) {
+            json = 1;
+        } else if (strcmp(argv[first], "--help") == 0) {
