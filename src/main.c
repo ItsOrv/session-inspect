@@ -23,3 +23,5 @@ int main(int argc, char **argv) {
         } else if (strcmp(argv[first], "--help") == 0) {
             usage();
             return 0;
+        } else if (argv[first][0] == '-' && argv[first][1] != '\0') {
+            fprintf(stderr, "session-inspect: unknown option %s\n", argv[first]);
