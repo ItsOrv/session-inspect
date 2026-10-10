@@ -21,3 +21,5 @@ int main(int argc, char **argv) {
         if (strcmp(argv[first], "--json") == 0) {
             json = 1;
         } else if (strcmp(argv[first], "--help") == 0) {
+            usage();
+            return 0;
