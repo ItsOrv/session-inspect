@@ -27,3 +27,5 @@ int main(int argc, char **argv) {
             fprintf(stderr, "session-inspect: unknown option %s\n", argv[first]);
             usage();
             return 2;
+        } else {
+            break;
