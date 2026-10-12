@@ -36,3 +36,5 @@ int main(int argc, char **argv) {
         usage();
         return 2;
     }
+
+    int failures = 0;
