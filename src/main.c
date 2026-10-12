@@ -34,3 +34,5 @@ int main(int argc, char **argv) {
 
     if (first >= argc) {
         usage();
+        return 2;
+    }
