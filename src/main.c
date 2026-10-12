@@ -40,3 +40,5 @@ int main(int argc, char **argv) {
     int failures = 0;
     for (int i = first; i < argc; i++) {
         session_info info;
+        sq_status status = session_read(argv[i], &info);
+
