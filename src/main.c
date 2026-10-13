@@ -46,3 +46,5 @@ int main(int argc, char **argv) {
             fprintf(stderr, "session-inspect: %s: %s\n", argv[i], sq_strerror(status));
             failures++;
             continue;
+        }
+        session_print(argv[i], &info, json);
