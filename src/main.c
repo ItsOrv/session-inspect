@@ -48,3 +48,5 @@ int main(int argc, char **argv) {
             continue;
         }
         session_print(argv[i], &info, json);
+    }
+    return failures ? 1 : 0;
