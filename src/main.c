@@ -44,3 +44,5 @@ int main(int argc, char **argv) {
 
         if (status != SQ_OK) {
             fprintf(stderr, "session-inspect: %s: %s\n", argv[i], sq_strerror(status));
+            failures++;
+            continue;
