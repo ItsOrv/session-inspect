@@ -50,3 +50,4 @@ int main(int argc, char **argv) {
         session_print(argv[i], &info, json);
     }
     return failures ? 1 : 0;
+}
