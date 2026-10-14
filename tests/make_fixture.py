@@ -2,3 +2,5 @@
 import sqlite3
 import sys
 
+path = sys.argv[1]
+entities = int(sys.argv[2]) if len(sys.argv) > 2 else 899
