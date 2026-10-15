@@ -10,3 +10,5 @@ connection.executescript(
     """
     create table version (version integer primary key);
     create table sessions (
+        dc_id integer primary key,
+        server_address text,
