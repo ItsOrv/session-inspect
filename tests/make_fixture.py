@@ -14,3 +14,4 @@ connection.executescript(
         server_address text,
         port integer,
         auth_key blob,
+        takeout_id integer
