@@ -12,3 +12,5 @@ connection.executescript(
     create table sessions (
         dc_id integer primary key,
         server_address text,
+        port integer,
+        auth_key blob,
