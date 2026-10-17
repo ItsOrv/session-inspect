@@ -17,3 +17,5 @@ connection.executescript(
         takeout_id integer
     );
     create table entities (
+        id integer primary key,
+        hash integer not null,
