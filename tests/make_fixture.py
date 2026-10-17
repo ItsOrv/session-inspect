@@ -23,3 +23,5 @@ connection.executescript(
         phone integer,
         name text,
         date integer
+    );
+    """
