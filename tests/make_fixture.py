@@ -21,3 +21,5 @@ connection.executescript(
         hash integer not null,
         username text,
         phone integer,
+        name text,
+        date integer
