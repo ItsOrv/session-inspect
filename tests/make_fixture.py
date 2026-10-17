@@ -19,3 +19,5 @@ connection.executescript(
     create table entities (
         id integer primary key,
         hash integer not null,
+        username text,
+        phone integer,
