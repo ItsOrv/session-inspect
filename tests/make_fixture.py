@@ -31,3 +31,4 @@ connection.execute(
     (4, "149.154.167.91", 443, bytes(range(256)), None),
 )
 connection.executemany(
+    "insert into entities values (?,?,?,?,?,?)",
