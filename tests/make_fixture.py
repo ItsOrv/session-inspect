@@ -25,3 +25,5 @@ connection.executescript(
         date integer
     );
     """
+)
+connection.execute(
