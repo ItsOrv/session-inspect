@@ -29,3 +29,5 @@ connection.executescript(
 connection.execute(
     "insert into sessions values (?,?,?,?,?)",
     (4, "149.154.167.91", 443, bytes(range(256)), None),
+)
+connection.executemany(
