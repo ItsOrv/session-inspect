@@ -1,0 +1,2 @@
+/* Tests build a real SQLite file byte by byte, then damage it in the ways a
+ * half-written or hostile file would be damaged. Nothing here may crash. */
