@@ -34,3 +34,5 @@ connection.executemany(
     "insert into entities values (?,?,?,?,?,?)",
     [(i, 1, None, None, None, 0) for i in range(1, entities + 1)],
 )
+connection.commit()
+connection.close()
