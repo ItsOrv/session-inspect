@@ -6,3 +6,5 @@
 #include <unistd.h>
 
 #include "session.h"
+#include "sqlite.h"
+
