@@ -2,3 +2,5 @@
  * half-written or hostile file would be damaged. Nothing here may crash. */
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
