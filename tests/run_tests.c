@@ -8,3 +8,5 @@
 #include "session.h"
 #include "sqlite.h"
 
+static int failures = 0;
+static int checks = 0;
