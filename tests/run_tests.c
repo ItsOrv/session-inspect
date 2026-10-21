@@ -13,3 +13,5 @@ static int checks = 0;
 
 #define CHECK(condition, ...)                                       \
     do {                                                            \
+        checks++;                                                   \
+        if (!(condition)) {                                         \
