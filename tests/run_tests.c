@@ -15,3 +15,5 @@ static int checks = 0;
     do {                                                            \
         checks++;                                                   \
         if (!(condition)) {                                         \
+            failures++;                                             \
+            printf("  FAIL %s:%d  ", __FILE__, __LINE__);           \
