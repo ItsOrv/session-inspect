@@ -19,3 +19,5 @@ static int checks = 0;
             printf("  FAIL %s:%d  ", __FILE__, __LINE__);           \
             printf(__VA_ARGS__);                                    \
             printf("\n");                                           \
+        }                                                           \
+    } while (0)
