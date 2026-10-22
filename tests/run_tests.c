@@ -21,3 +21,5 @@ static int checks = 0;
             printf("\n");                                           \
         }                                                           \
     } while (0)
+
+static const char *FIXTURE = "tests/fixture.session";
