@@ -23,3 +23,5 @@ static int checks = 0;
     } while (0)
 
 static const char *FIXTURE = "tests/fixture.session";
+static const char *SCRATCH = "tests/scratch.session";
+
