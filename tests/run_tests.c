@@ -27,3 +27,4 @@ static const char *SCRATCH = "tests/scratch.session";
 
 static int make_fixture(void) {
     /* Written by sqlite3 itself so the bytes are genuinely what SQLite produces. */
+    char command[256];
