@@ -25,3 +25,5 @@ static int checks = 0;
 static const char *FIXTURE = "tests/fixture.session";
 static const char *SCRATCH = "tests/scratch.session";
 
+static int make_fixture(void) {
+    /* Written by sqlite3 itself so the bytes are genuinely what SQLite produces. */
