@@ -32,3 +32,5 @@ static int make_fixture(void) {
     unlink(FIXTURE);
     return system(command);
 }
+
+static size_t read_all(const char *path, unsigned char **out) {
