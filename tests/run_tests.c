@@ -30,3 +30,5 @@ static int make_fixture(void) {
     char command[256];
     snprintf(command, sizeof(command), "python3 tests/make_fixture.py %s 899", FIXTURE);
     unlink(FIXTURE);
+    return system(command);
+}
