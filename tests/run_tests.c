@@ -44,3 +44,4 @@ static size_t read_all(const char *path, unsigned char **out) {
     fclose(file);
     return got;
 }
+
