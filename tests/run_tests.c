@@ -38,3 +38,5 @@ static size_t read_all(const char *path, unsigned char **out) {
     if (!file) return 0;
     fseek(file, 0, SEEK_END);
     long size = ftell(file);
+    fseek(file, 0, SEEK_SET);
+    *out = malloc((size_t)size);
