@@ -42,3 +42,5 @@ static size_t read_all(const char *path, unsigned char **out) {
     *out = malloc((size_t)size);
     size_t got = fread(*out, 1, (size_t)size, file);
     fclose(file);
+    return got;
+}
