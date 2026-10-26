@@ -51,3 +51,5 @@ static void write_all(const char *path, const unsigned char *data, size_t size) 
     fclose(file);
 }
 
+static void test_reads_a_real_session(void) {
+    printf("reads a real session file\n");
