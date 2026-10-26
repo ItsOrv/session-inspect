@@ -45,3 +45,5 @@ static size_t read_all(const char *path, unsigned char **out) {
     return got;
 }
 
+static void write_all(const char *path, const unsigned char *data, size_t size) {
+    FILE *file = fopen(path, "wb");
