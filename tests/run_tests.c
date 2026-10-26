@@ -49,3 +49,5 @@ static void write_all(const char *path, const unsigned char *data, size_t size) 
     FILE *file = fopen(path, "wb");
     fwrite(data, 1, size, file);
     fclose(file);
+}
+
