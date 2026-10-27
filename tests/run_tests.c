@@ -57,3 +57,5 @@ static void test_reads_a_real_session(void) {
     sq_status status = session_read(FIXTURE, &info);
 
     CHECK(status == SQ_OK, "expected ok, got %s", sq_strerror(status));
+    CHECK(info.dc_id == 4, "dc_id was %d", info.dc_id);
+    CHECK(info.port == 443, "port was %d", info.port);
