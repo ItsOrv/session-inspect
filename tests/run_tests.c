@@ -53,3 +53,5 @@ static void write_all(const char *path, const unsigned char *data, size_t size) 
 
 static void test_reads_a_real_session(void) {
     printf("reads a real session file\n");
+    session_info info;
+    sq_status status = session_read(FIXTURE, &info);
