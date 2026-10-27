@@ -55,3 +55,5 @@ static void test_reads_a_real_session(void) {
     printf("reads a real session file\n");
     session_info info;
     sq_status status = session_read(FIXTURE, &info);
+
+    CHECK(status == SQ_OK, "expected ok, got %s", sq_strerror(status));
