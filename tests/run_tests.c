@@ -62,3 +62,5 @@ static void test_reads_a_real_session(void) {
     CHECK(strcmp(info.server, "149.154.167.91") == 0, "server was %s", info.server);
     CHECK(info.auth_key_length == 256, "key was %zu bytes", info.auth_key_length);
     CHECK(info.has_auth_key == 1, "key not recognised as usable");
+}
+
