@@ -59,3 +59,5 @@ static void test_reads_a_real_session(void) {
     CHECK(status == SQ_OK, "expected ok, got %s", sq_strerror(status));
     CHECK(info.dc_id == 4, "dc_id was %d", info.dc_id);
     CHECK(info.port == 443, "port was %d", info.port);
+    CHECK(strcmp(info.server, "149.154.167.91") == 0, "server was %s", info.server);
+    CHECK(info.auth_key_length == 256, "key was %zu bytes", info.auth_key_length);
