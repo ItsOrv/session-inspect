@@ -64,3 +64,5 @@ static void test_reads_a_real_session(void) {
     CHECK(info.has_auth_key == 1, "key not recognised as usable");
 }
 
+static void test_counts_entities_across_pages(void) {
+    printf("counts entities across a multi-page table\n");
