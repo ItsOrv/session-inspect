@@ -72,3 +72,5 @@ static void test_counts_entities_across_pages(void) {
     CHECK(info.entity_count == 899, "entity count was %ld", info.entity_count);
 }
 
+static void test_fingerprint_is_stable_and_distinct(void) {
+    printf("fingerprint is stable for one key\n");
