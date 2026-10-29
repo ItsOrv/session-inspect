@@ -68,3 +68,5 @@ static void test_counts_entities_across_pages(void) {
     printf("counts entities across a multi-page table\n");
     session_info info;
     CHECK(session_read(FIXTURE, &info) == SQ_OK, "read failed");
+    /* 899 rows does not fit on one page, so this walks interior nodes. */
+    CHECK(info.entity_count == 899, "entity count was %ld", info.entity_count);
