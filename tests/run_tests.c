@@ -76,3 +76,5 @@ static void test_fingerprint_is_stable_and_distinct(void) {
     printf("fingerprint is stable for one key\n");
     session_info first, second;
     CHECK(session_read(FIXTURE, &first) == SQ_OK, "first read failed");
+    CHECK(session_read(FIXTURE, &second) == SQ_OK, "second read failed");
+    CHECK(first.auth_key_fingerprint == second.auth_key_fingerprint,
