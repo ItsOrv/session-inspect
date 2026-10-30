@@ -79,3 +79,5 @@ static void test_fingerprint_is_stable_and_distinct(void) {
     CHECK(session_read(FIXTURE, &second) == SQ_OK, "second read failed");
     CHECK(first.auth_key_fingerprint == second.auth_key_fingerprint,
           "fingerprint changed between reads");
+    CHECK(first.auth_key_fingerprint != 0, "fingerprint was zero");
+}
