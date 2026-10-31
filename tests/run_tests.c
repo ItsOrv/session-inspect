@@ -81,3 +81,5 @@ static void test_fingerprint_is_stable_and_distinct(void) {
           "fingerprint changed between reads");
     CHECK(first.auth_key_fingerprint != 0, "fingerprint was zero");
 }
+
+static void test_rejects_a_non_database(void) {
