@@ -87,3 +87,5 @@ static void test_rejects_a_non_database(void) {
     /* Long enough to get past the size check, so the magic is what rejects it. */
     unsigned char junk[512];
     memset(junk, 'x', sizeof(junk));
+    write_all(SCRATCH, junk, sizeof(junk));
+
