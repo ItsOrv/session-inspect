@@ -83,3 +83,5 @@ static void test_fingerprint_is_stable_and_distinct(void) {
 }
 
 static void test_rejects_a_non_database(void) {
+    printf("rejects a file that is not a database\n");
+    /* Long enough to get past the size check, so the magic is what rejects it. */
