@@ -93,3 +93,5 @@ static void test_rejects_a_non_database(void) {
     CHECK(session_read(SCRATCH, &info) == SQ_ERR_NOT_SQLITE, "wrong status for junk input");
 }
 
+static void test_rejects_a_tiny_file(void) {
+    printf("rejects a file shorter than a header\n");
