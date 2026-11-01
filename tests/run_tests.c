@@ -91,3 +91,5 @@ static void test_rejects_a_non_database(void) {
 
     session_info info;
     CHECK(session_read(SCRATCH, &info) == SQ_ERR_NOT_SQLITE, "wrong status for junk input");
+}
+
