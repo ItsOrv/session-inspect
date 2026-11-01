@@ -95,3 +95,4 @@ static void test_rejects_a_non_database(void) {
 
 static void test_rejects_a_tiny_file(void) {
     printf("rejects a file shorter than a header\n");
+    write_all(SCRATCH, (const unsigned char *)"SQLite", 6);
