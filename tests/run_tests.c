@@ -89,3 +89,5 @@ static void test_rejects_a_non_database(void) {
     memset(junk, 'x', sizeof(junk));
     write_all(SCRATCH, junk, sizeof(junk));
 
+    session_info info;
+    CHECK(session_read(SCRATCH, &info) == SQ_ERR_NOT_SQLITE, "wrong status for junk input");
