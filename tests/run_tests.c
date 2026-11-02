@@ -100,3 +100,5 @@ static void test_rejects_a_tiny_file(void) {
     session_info info;
     CHECK(session_read(SCRATCH, &info) == SQ_ERR_TRUNCATED, "wrong status for a short file");
 }
+
+static void test_survives_truncation_at_every_page(void) {
