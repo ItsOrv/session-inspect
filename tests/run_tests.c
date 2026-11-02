@@ -98,3 +98,5 @@ static void test_rejects_a_tiny_file(void) {
     write_all(SCRATCH, (const unsigned char *)"SQLite", 6);
 
     session_info info;
+    CHECK(session_read(SCRATCH, &info) == SQ_ERR_TRUNCATED, "wrong status for a short file");
+}
