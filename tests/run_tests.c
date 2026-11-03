@@ -104,3 +104,5 @@ static void test_rejects_a_tiny_file(void) {
 static void test_survives_truncation_at_every_page(void) {
     printf("survives truncation at many lengths\n");
     unsigned char *data;
+    size_t size = read_all(FIXTURE, &data);
+    CHECK(size > 4096, "fixture is unexpectedly small");
