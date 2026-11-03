@@ -106,3 +106,5 @@ static void test_survives_truncation_at_every_page(void) {
     unsigned char *data;
     size_t size = read_all(FIXTURE, &data);
     CHECK(size > 4096, "fixture is unexpectedly small");
+
+    int crashes = 0;
