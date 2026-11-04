@@ -112,3 +112,4 @@ static void test_survives_truncation_at_every_page(void) {
         write_all(SCRATCH, data, cut);
         session_info info;
         sq_status status = session_read(SCRATCH, &info);
+        /* Any status is fine. Returning at all is the point. */
