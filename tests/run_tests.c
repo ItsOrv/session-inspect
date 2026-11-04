@@ -110,3 +110,5 @@ static void test_survives_truncation_at_every_page(void) {
     int crashes = 0;
     for (size_t cut = 100; cut < size; cut += 512) {
         write_all(SCRATCH, data, cut);
+        session_info info;
+        sq_status status = session_read(SCRATCH, &info);
