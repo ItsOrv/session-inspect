@@ -119,3 +119,5 @@ static void test_survives_truncation_at_every_page(void) {
     CHECK(crashes == 0, "a truncated file brought the reader down");
     free(data);
 }
+
+static void test_survives_corrupted_bytes(void) {
