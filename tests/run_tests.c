@@ -123,3 +123,5 @@ static void test_survives_truncation_at_every_page(void) {
 static void test_survives_corrupted_bytes(void) {
     printf("survives single-byte corruption\n");
     unsigned char *data;
+    size_t size = read_all(FIXTURE, &data);
+
