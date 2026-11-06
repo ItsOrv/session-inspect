@@ -127,3 +127,5 @@ static void test_survives_corrupted_bytes(void) {
 
     unsigned seed = 12345;
     for (int round = 0; round < 400; round++) {
+        unsigned char *copy = malloc(size);
+        memcpy(copy, data, size);
