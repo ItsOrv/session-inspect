@@ -130,3 +130,5 @@ static void test_survives_corrupted_bytes(void) {
         unsigned char *copy = malloc(size);
         memcpy(copy, data, size);
 
+        /* Leave the magic alone: we want pages to be wrong, not the file type. */
+        for (int flip = 0; flip < 4; flip++) {
