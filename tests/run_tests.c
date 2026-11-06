@@ -125,3 +125,5 @@ static void test_survives_corrupted_bytes(void) {
     unsigned char *data;
     size_t size = read_all(FIXTURE, &data);
 
+    unsigned seed = 12345;
+    for (int round = 0; round < 400; round++) {
