@@ -134,3 +134,5 @@ static void test_survives_corrupted_bytes(void) {
         for (int flip = 0; flip < 4; flip++) {
             seed = seed * 1103515245u + 12345u;
             size_t at = 16 + (seed >> 8) % (size - 16);
+            copy[at] = (unsigned char)(seed >> 3);
+        }
