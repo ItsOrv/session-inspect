@@ -136,3 +136,5 @@ static void test_survives_corrupted_bytes(void) {
             size_t at = 16 + (seed >> 8) % (size - 16);
             copy[at] = (unsigned char)(seed >> 3);
         }
+        write_all(SCRATCH, copy, size);
+        free(copy);
