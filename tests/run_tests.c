@@ -142,3 +142,5 @@ static void test_survives_corrupted_bytes(void) {
         session_info info;
         sq_status status = session_read(SCRATCH, &info);
         (void)status;
+    }
+    CHECK(1, "unreachable");
