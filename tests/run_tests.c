@@ -138,3 +138,5 @@ static void test_survives_corrupted_bytes(void) {
         }
         write_all(SCRATCH, copy, size);
         free(copy);
+
+        session_info info;
