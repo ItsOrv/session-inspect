@@ -144,3 +144,5 @@ static void test_survives_corrupted_bytes(void) {
         (void)status;
     }
     CHECK(1, "unreachable");
+    free(data);
+}
