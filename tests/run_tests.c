@@ -149,3 +149,5 @@ static void test_survives_corrupted_bytes(void) {
 
 static void test_page_size_must_be_sane(void) {
     printf("rejects an impossible page size\n");
+    unsigned char *data;
+    size_t size = read_all(FIXTURE, &data);
