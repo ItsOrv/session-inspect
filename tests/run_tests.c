@@ -151,3 +151,5 @@ static void test_page_size_must_be_sane(void) {
     printf("rejects an impossible page size\n");
     unsigned char *data;
     size_t size = read_all(FIXTURE, &data);
+
+    data[16] = 0x00; /* page size 3 is neither 1 nor a power of two >= 512 */
