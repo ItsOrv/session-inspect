@@ -147,3 +147,5 @@ static void test_survives_corrupted_bytes(void) {
     free(data);
 }
 
+static void test_page_size_must_be_sane(void) {
+    printf("rejects an impossible page size\n");
