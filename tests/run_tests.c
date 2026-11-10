@@ -153,3 +153,5 @@ static void test_page_size_must_be_sane(void) {
     size_t size = read_all(FIXTURE, &data);
 
     data[16] = 0x00; /* page size 3 is neither 1 nor a power of two >= 512 */
+    data[17] = 0x03;
+    write_all(SCRATCH, data, size);
