@@ -157,3 +157,5 @@ static void test_page_size_must_be_sane(void) {
     write_all(SCRATCH, data, size);
 
     session_info info;
+    CHECK(session_read(SCRATCH, &info) == SQ_ERR_CORRUPT, "bad page size was accepted");
+    free(data);
