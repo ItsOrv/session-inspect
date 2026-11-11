@@ -163,3 +163,4 @@ static void test_page_size_must_be_sane(void) {
 
 static void test_missing_table_is_reported(void) {
     printf("reports a database with no sessions table\n");
+    char command[256];
