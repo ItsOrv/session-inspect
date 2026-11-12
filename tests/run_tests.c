@@ -170,3 +170,5 @@ static void test_missing_table_is_reported(void) {
     unlink(SCRATCH);
     if (system(command) != 0) return;
 
+    session_info info;
+    CHECK(session_read(SCRATCH, &info) == SQ_ERR_NO_TABLE, "missing table not reported");
