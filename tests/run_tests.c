@@ -174,3 +174,5 @@ static void test_missing_table_is_reported(void) {
     CHECK(session_read(SCRATCH, &info) == SQ_ERR_NO_TABLE, "missing table not reported");
 }
 
+static void test_missing_file(void) {
+    printf("reports a file that is not there\n");
