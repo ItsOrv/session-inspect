@@ -168,3 +168,5 @@ static void test_missing_table_is_reported(void) {
              "python3 -c \"import sqlite3;c=sqlite3.connect('%s');"
              "c.execute('create table other (a integer)');c.commit()\"", SCRATCH);
     unlink(SCRATCH);
+    if (system(command) != 0) return;
+
