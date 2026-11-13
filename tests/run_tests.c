@@ -180,3 +180,4 @@ static void test_missing_file(void) {
     CHECK(session_read("tests/definitely-not-here.session", &info) == SQ_ERR_IO,
           "missing file not reported as io error");
 }
+
