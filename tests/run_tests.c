@@ -176,3 +176,5 @@ static void test_missing_table_is_reported(void) {
 
 static void test_missing_file(void) {
     printf("reports a file that is not there\n");
+    session_info info;
+    CHECK(session_read("tests/definitely-not-here.session", &info) == SQ_ERR_IO,
