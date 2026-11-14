@@ -185,3 +185,5 @@ static void test_error_strings_exist(void) {
     printf("every status has a message\n");
     sq_status all[] = {SQ_OK, SQ_ERR_IO, SQ_ERR_NOT_SQLITE, SQ_ERR_TRUNCATED,
                        SQ_ERR_CORRUPT, SQ_ERR_UNSUPPORTED, SQ_ERR_NO_TABLE, SQ_ERR_TOO_DEEP};
+    for (size_t i = 0; i < sizeof(all) / sizeof(all[0]); i++) {
+        const char *message = sq_strerror(all[i]);
