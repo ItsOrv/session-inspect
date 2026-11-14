@@ -187,3 +187,5 @@ static void test_error_strings_exist(void) {
                        SQ_ERR_CORRUPT, SQ_ERR_UNSUPPORTED, SQ_ERR_NO_TABLE, SQ_ERR_TOO_DEEP};
     for (size_t i = 0; i < sizeof(all) / sizeof(all[0]); i++) {
         const char *message = sq_strerror(all[i]);
+        CHECK(message && strcmp(message, "unknown error") != 0, "status %d has no message", all[i]);
+    }
