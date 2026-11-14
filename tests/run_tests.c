@@ -181,3 +181,5 @@ static void test_missing_file(void) {
           "missing file not reported as io error");
 }
 
+static void test_error_strings_exist(void) {
+    printf("every status has a message\n");
