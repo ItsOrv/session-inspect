@@ -191,3 +191,5 @@ static void test_error_strings_exist(void) {
     }
 }
 
+int main(void) {
+    if (make_fixture() != 0) {
