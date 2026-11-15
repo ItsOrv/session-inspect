@@ -189,3 +189,5 @@ static void test_error_strings_exist(void) {
         const char *message = sq_strerror(all[i]);
         CHECK(message && strcmp(message, "unknown error") != 0, "status %d has no message", all[i]);
     }
+}
+
