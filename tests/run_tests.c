@@ -200,3 +200,5 @@ int main(void) {
     test_reads_a_real_session();
     test_counts_entities_across_pages();
     test_fingerprint_is_stable_and_distinct();
+    test_rejects_a_non_database();
+    test_rejects_a_tiny_file();
