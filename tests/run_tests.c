@@ -197,3 +197,4 @@ int main(void) {
         return 77;
     }
 
+    test_reads_a_real_session();
