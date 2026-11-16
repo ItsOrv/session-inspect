@@ -202,3 +202,5 @@ int main(void) {
     test_fingerprint_is_stable_and_distinct();
     test_rejects_a_non_database();
     test_rejects_a_tiny_file();
+    test_survives_truncation_at_every_page();
+    test_survives_corrupted_bytes();
