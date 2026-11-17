@@ -208,3 +208,5 @@ int main(void) {
     test_missing_table_is_reported();
     test_missing_file();
     test_error_strings_exist();
+
+    unlink(SCRATCH);
