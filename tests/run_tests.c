@@ -204,3 +204,5 @@ int main(void) {
     test_rejects_a_tiny_file();
     test_survives_truncation_at_every_page();
     test_survives_corrupted_bytes();
+    test_page_size_must_be_sane();
+    test_missing_table_is_reported();
