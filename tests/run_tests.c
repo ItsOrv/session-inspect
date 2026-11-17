@@ -210,3 +210,5 @@ int main(void) {
     test_error_strings_exist();
 
     unlink(SCRATCH);
+    unlink(FIXTURE);
+
