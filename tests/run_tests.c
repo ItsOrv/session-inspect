@@ -206,3 +206,5 @@ int main(void) {
     test_survives_corrupted_bytes();
     test_page_size_must_be_sane();
     test_missing_table_is_reported();
+    test_missing_file();
+    test_error_strings_exist();
