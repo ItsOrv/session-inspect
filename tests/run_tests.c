@@ -212,3 +212,5 @@ int main(void) {
     unlink(SCRATCH);
     unlink(FIXTURE);
 
+    printf("\n%d checks, %d failures\n", checks, failures);
+    return failures ? 1 : 0;
