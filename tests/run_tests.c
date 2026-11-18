@@ -214,3 +214,4 @@ int main(void) {
 
     printf("\n%d checks, %d failures\n", checks, failures);
     return failures ? 1 : 0;
+}
