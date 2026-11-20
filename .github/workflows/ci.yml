@@ -14,3 +14,5 @@ jobs:
         cc: [gcc, clang]
 
     steps:
+      - uses: actions/checkout@v4
+
