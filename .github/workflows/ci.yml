@@ -23,3 +23,4 @@ jobs:
         run: make CC=${{ matrix.cc }} test
 
       - name: Sanitizers
+        run: make CC=${{ matrix.cc }} asan
