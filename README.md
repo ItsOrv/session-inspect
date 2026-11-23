@@ -7,3 +7,4 @@ and without printing the key.
 $ session-inspect 989121234567.session
 989121234567.session
   dc            4 (149.154.167.91:443)
+  auth key      256 bytes, fingerprint 328c2a60b55f898d
