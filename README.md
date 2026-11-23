@@ -10,3 +10,5 @@ $ session-inspect 989121234567.session
   auth key      256 bytes, fingerprint 328c2a60b55f898d
   entities      4454 cached
 ```
+
+I wrote this after finding session files in the history of a public repository
