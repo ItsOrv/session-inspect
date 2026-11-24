@@ -16,3 +16,5 @@ of mine. Working out what had leaked meant answering three questions for each
 file — is there a real key in it, are any two files the same key, and how much
 of the account's chat list is cached alongside it — and the fastest thing to
 hand was a throwaway Python loop. This is that, done properly.
+
+## Why it parses SQLite itself
