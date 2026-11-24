@@ -12,3 +12,5 @@ $ session-inspect 989121234567.session
 ```
 
 I wrote this after finding session files in the history of a public repository
+of mine. Working out what had leaked meant answering three questions for each
+file — is there a real key in it, are any two files the same key, and how much
