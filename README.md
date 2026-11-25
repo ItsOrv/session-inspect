@@ -18,3 +18,5 @@ of the account's chat list is cached alongside it — and the fastest thing to
 hand was a throwaway Python loop. This is that, done properly.
 
 ## Why it parses SQLite itself
+
+There is no `libsqlite3` dependency. It reads the file format directly: header,
