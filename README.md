@@ -20,3 +20,5 @@ hand was a throwaway Python loop. This is that, done properly.
 ## Why it parses SQLite itself
 
 There is no `libsqlite3` dependency. It reads the file format directly: header,
+schema on page 1, then the table b-tree, decoding varints and the record serial
+types by hand.
