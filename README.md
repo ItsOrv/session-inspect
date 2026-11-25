@@ -24,3 +24,4 @@ schema on page 1, then the table b-tree, decoding varints and the record serial
 types by hand.
 
 That is not for the fun of it. `sqlite3_open` refuses a database that a running
+client holds a lock on, and gives up on one that was truncated mid-write. Those
