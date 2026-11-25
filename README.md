@@ -22,3 +22,5 @@ hand was a throwaway Python loop. This is that, done properly.
 There is no `libsqlite3` dependency. It reads the file format directly: header,
 schema on page 1, then the table b-tree, decoding varints and the record serial
 types by hand.
+
+That is not for the fun of it. `sqlite3_open` refuses a database that a running
