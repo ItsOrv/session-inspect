@@ -27,3 +27,5 @@ That is not for the fun of it. `sqlite3_open` refuses a database that a running
 client holds a lock on, and gives up on one that was truncated mid-write. Those
 are exactly the files you want to inspect — the session belonging to the client
 that is misbehaving right now, or the half-copied one you pulled out of a
+backup. Reading the bytes works on both.
+
