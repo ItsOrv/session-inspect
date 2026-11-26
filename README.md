@@ -29,3 +29,5 @@ are exactly the files you want to inspect — the session belonging to the clien
 that is misbehaving right now, or the half-copied one you pulled out of a
 backup. Reading the bytes works on both.
 
+It also means the tool never writes to the file, so inspecting a session cannot
+be what corrupts it.
