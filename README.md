@@ -31,3 +31,5 @@ backup. Reading the bytes works on both.
 
 It also means the tool never writes to the file, so inspecting a session cannot
 be what corrupts it.
+
+## The fingerprint
