@@ -39,3 +39,5 @@ and is not presented as one; it exists so that
 
 ```bash
 session-inspect --json *.session | jq -r .auth_key_fingerprint | sort | uniq -d
+```
+
