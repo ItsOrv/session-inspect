@@ -33,3 +33,5 @@ It also means the tool never writes to the file, so inspecting a session cannot
 be what corrupts it.
 
 ## The fingerprint
+
+FNV-1a over the key, printed as 16 hex digits. It is not a cryptographic hash
