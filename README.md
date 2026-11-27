@@ -37,3 +37,5 @@ be what corrupts it.
 FNV-1a over the key, printed as 16 hex digits. It is not a cryptographic hash
 and is not presented as one; it exists so that
 
+```bash
+session-inspect --json *.session | jq -r .auth_key_fingerprint | sort | uniq -d
