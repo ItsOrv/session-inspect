@@ -35,3 +35,5 @@ be what corrupts it.
 ## The fingerprint
 
 FNV-1a over the key, printed as 16 hex digits. It is not a cryptographic hash
+and is not presented as one; it exists so that
+
