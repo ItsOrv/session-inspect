@@ -44,3 +44,5 @@ session-inspect --json *.session | jq -r .auth_key_fingerprint | sort | uniq -d
 finds the files that carry the same key. Deduplicating 17 session files that
 way is what this was written for. The key itself is never printed.
 
+## Building
+
