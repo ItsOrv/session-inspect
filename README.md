@@ -46,3 +46,5 @@ way is what this was written for. The key itself is never printed.
 
 ## Building
 
+```bash
+make            # session-inspect
