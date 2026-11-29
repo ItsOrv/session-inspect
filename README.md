@@ -52,3 +52,5 @@ make test       # 28 checks
 make asan       # the same tests under AddressSanitizer and UBSan
 ```
 
+C11, no dependencies beyond libc. Builds clean under
+`-Wall -Wextra -Wpedantic -Wshadow -Wconversion`.
