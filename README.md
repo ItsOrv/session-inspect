@@ -60,3 +60,4 @@ C11, no dependencies beyond libc. Builds clean under
 A session file can be malformed, truncated, or hostile, and every offset in it
 is attacker-controlled. Page offsets, cell pointers, payload lengths, and
 varints are bounds-checked against the mapped region before use; b-tree descent
+is depth-limited; payloads that spill onto overflow pages are refused rather
