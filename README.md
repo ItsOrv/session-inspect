@@ -56,3 +56,5 @@ C11, no dependencies beyond libc. Builds clean under
 `-Wall -Wextra -Wpedantic -Wshadow -Wconversion`.
 
 ## On reading untrusted files
+
+A session file can be malformed, truncated, or hostile, and every offset in it
