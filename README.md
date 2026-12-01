@@ -65,3 +65,5 @@ than reassembled on a guess.
 
 The tests exercise this rather than assert it: the fixture is truncated at every
 512-byte boundary and corrupted at 1,600 random offsets, and the reader has to
+return a status for each without crashing. That suite runs under ASan and UBSan
+in CI.
