@@ -63,3 +63,5 @@ varints are bounds-checked against the mapped region before use; b-tree descent
 is depth-limited; payloads that spill onto overflow pages are refused rather
 than reassembled on a guess.
 
+The tests exercise this rather than assert it: the fixture is truncated at every
+512-byte boundary and corrupted at 1,600 random offsets, and the reader has to
