@@ -75,3 +75,5 @@ entities — large enough that the entity table spans interior b-tree pages, not
 just leaves. Every field matched Python's `sqlite3` output: dc, server, port,
 key length, entity count, and fingerprint.
 
+## Licence
+
