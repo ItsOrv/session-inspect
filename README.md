@@ -69,3 +69,5 @@ return a status for each without crashing. That suite runs under ASan and UBSan
 in CI.
 
 ## Verification
+
+Checked against 12 real session files and one 188 KB file with 4,454 cached
