@@ -77,3 +77,4 @@ key length, entity count, and fingerprint.
 
 ## Licence
 
+MIT.
